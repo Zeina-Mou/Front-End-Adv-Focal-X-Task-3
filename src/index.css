@@ -1,0 +1,60 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Raleway:wght@300;400;500;600;700&display=swap');
+
+/*  Reset  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* General Variables */
+:root {
+  /* Fonts */
+  --font-primary: 'Outfit', sans-serif;
+  --font-secondary: 'Raleway', sans-serif;
+
+  /* Colors */
+  --bg-main: #FFEFE5;
+  --font-main: #262626;
+  --font-secondry: #333333;;
+  /* Margin - Navbar, Footer, Announcements */
+  --margin-nav: 18px 50px;
+
+  /* Margin - Body Sections */
+  --margin-section: 100px 166px;
+}
+
+/* Body */
+
+body {
+  background-color: var(--bg-main);
+  font-family: var(--font-primary);
+  color: var(--font-main);
+}
+
+/* Main Margin Class For Nav,Footer,Announcement */
+.nav-margin {
+  margin: var(--margin-nav);
+}
+
+/* Margin Class For Body Sections */
+.section-margin {
+  margin: var(--margin-section);
+}
+
+/*  Breakpoint 1440  */
+@media (max-width: 1440px) {
+  :root {
+    --margin-nav: 18px 50px;
+    --margin-section: 75px 80px;
+  }
+}
+
+/*  Breakpoint 992  */
+@media (max-width: 992px) {
+  :root {
+    --margin-nav: 40px 16px 14px;
+    --margin-section: 40px 16px;
+  }
+}

@@ -1,0 +1,127 @@
+.home-hero {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    gap: 60px;
+}
+
+/*  Image  */
+.home-hero__image {
+    width: 50%;
+    max-width: 765px;
+    height: auto;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+/*  Content  */
+.home-hero__content {
+    flex: 1;
+    min-width: 0;
+}
+
+.home-hero__badge {
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 150%;
+    border-bottom: 1px solid #262626;
+    width: fit-content;
+    padding-bottom: 6px;
+    margin: 0 0 10px;
+}
+
+.home-hero__title {
+    font-weight: 800;
+    font-size: clamp(30px, 3.2vw, 54px);
+    line-height: 130%;
+    padding-bottom: 20px;
+}
+
+.home-hero__title-highlight {
+    color: #FF8D4D;
+}
+
+.home-hero__description {
+    font-size: clamp(16px, 1.1vw, 20px);
+    line-height: 150%;
+    font-weight: 500;
+    padding-bottom: 50px;
+}
+
+/*  Stats  */
+.home-hero__stats {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 3px solid #262626;
+    border-radius: 10px;
+    padding: 20px 40px;
+    box-shadow: 6px 6px 0px 1px #FFBE99;
+    background-color: #FFEFE5;
+    gap: clamp(12px, 2vw, 40px);
+}
+
+.home-hero__stat {
+    flex: 1;
+    min-width: 0;
+}
+
+.home-hero__stat-value {
+    font-weight: 800;
+    font-size: clamp(28px, 2.4vw, 44px);
+    line-height: 150%;
+    margin: 0;
+}
+
+.home-hero__stat-label {
+    font-weight: 500;
+    font-size: clamp(14px, 1vw, 20px);
+    margin: 0;
+}
+
+/*  1440  */
+@media (max-width: 1440px) {
+    .home-hero {
+        gap: 50px;
+    }
+    .home-hero__image {
+        max-width: 615px;
+    }
+}
+
+/*  992  */
+@media (max-width: 992px) {
+    .home-hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .home-hero__image {
+        width: 100%;
+        max-width: 358px;
+    }
+
+    .home-hero__badge {
+        margin: 0 auto 10px;
+    }
+
+    .home-hero__stats {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .home-hero__stat {
+        width: 100%;
+    }
+
+    .home-hero__stat:not(:last-child) {
+        padding-right: 0;
+        margin-right: 0;
+        border-right: none;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+        border-bottom: 1px solid #262626;
+    }
+}

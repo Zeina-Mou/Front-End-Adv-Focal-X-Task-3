@@ -1,0 +1,83 @@
+.card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+}
+
+.card__icon {
+    position: absolute;
+    top: 0;
+    left: 30px;
+    padding: 16px;
+    background-color: #FFDECC;
+    border: 2px solid #262626;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+.card__icon img {
+    width: 32px;
+    height: 32px;
+    display: block;
+}
+
+.card__body {
+    flex: 1;
+    padding: 80px 50px 50px;
+    border-radius: 12px;
+    background-color: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 4px 4px 0px 2px #1E1E1E;
+}
+
+.card__title {
+    font-family: var(--font-secondary);
+    font-weight: 900;
+    font-size: 28px;
+    line-height: 130%;
+    padding-bottom: 16px;
+}
+
+.card__description {
+    font-family: var(--font-primary);
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #333333;
+}
+
+/*  1440  */
+@media (max-width: 1440px) {
+    .card__body {
+        padding: 60px 40px 40px;
+    }
+    .card__title {
+        font-size: 24px;
+    }
+
+    .card__description {
+        font-size: 16px;
+    }
+}
+
+/*  992  */
+@media (max-width: 992px) {
+    .card__body {
+        padding: 50px 30px 30px;
+    }
+    .card__title {
+        font-size: 20px;
+    }
+
+    .card__icon img {
+        width: 24px;
+        height: 24px;
+    }
+    .card__description {
+        font-size: 14px;
+    }
+}

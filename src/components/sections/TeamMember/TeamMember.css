@@ -1,0 +1,173 @@
+.team__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 32px;
+}
+
+/*  Card  */
+.team__card {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding: 50px;
+    background: #FFFFFF;
+    border: 2px solid #262626;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+    border-radius: 12px;
+}
+
+/*  Header  */
+.team__card-header {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.team__card-info {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 16px;
+}
+
+.team__card-image {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.team__card-name {
+    font-family: var(--font-secondary);
+    font-weight: 800;
+    font-size: 30px;
+    line-height: 150%;
+    color: #333333;
+    margin: 0;
+}
+
+.team__card-btn {
+    padding: 16px;
+    background: #FFDECC;
+    border: 2px solid #262626;
+    border-radius: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.2s;
+}
+
+.team__card-btn:hover {
+    background: #FFBE99;
+}
+
+.team__card-icon {
+    width: 24px;
+    height: 24px;
+}
+
+/*  Body  */
+.team__card-body {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 24px;
+    background: #FFF5F0;
+    border: 2px solid #262626;
+    border-radius: 10px;
+}
+
+.team__card-qualification {
+    font-family: var(--font-primary);
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 150%;
+    color: #333333;
+    margin: 0;
+}
+
+.team__card-description {
+    font-family: var(--font-primary);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #333333;
+    margin: 0;
+}
+
+/*  1440  */
+@media (max-width: 1440px) {
+    .team__card {
+        padding: 40px;
+        gap: 30px;
+    }
+
+    .team__card-info {
+        gap: 12px;
+    }
+
+    .team__card-image {
+        width: 80px;
+        height: 80px;
+    }
+
+    .team__card-name {
+        font-size: 24px;
+    }
+
+    .team__card-btn {
+        padding: 16px;
+    }
+
+    .team__card-icon {
+        width: 20px;
+        height: 20px;
+    }
+
+    .team__card-qualification {
+        font-size: 20px;
+    }
+
+    .team__card-description {
+        font-size: 16px;
+    }
+}
+
+/*  992  */
+@media (max-width: 992px) {
+    .team__grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team__card {
+        padding: 30px;
+    }
+
+    .team__card-info {
+        gap: 10px;
+    }
+
+    .team__card-image {
+        width: 60px;
+        height: 60px;
+    }
+
+    .team__card-name {
+        font-size: 20px;
+    }
+
+    .team__card-btn {
+        padding: 14px;
+    }
+
+    .team__card-qualification {
+        font-size: 20px;
+    }
+
+    .team__card-description {
+        font-size: 16px;
+    }
+}

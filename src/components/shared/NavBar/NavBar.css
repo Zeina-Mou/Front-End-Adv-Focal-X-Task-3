@@ -1,0 +1,127 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    background: #FFFFFF;
+    border: 2px solid #262626;
+    border-radius: 8px;
+    position: relative;
+}
+
+/*  Logo  */
+.navbar__logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 24px;
+    background: #FF8D4D;
+    border-right: 2px solid #262626;
+    border-radius: 6px 0px 0px 6px;
+}
+
+.navbar__logo-text {
+    font-family: var(--font-primary);
+    font-weight: 700;
+    font-size: clamp(14px, 1.2vw, 18px);
+    white-space: nowrap;
+}
+
+/*  Links  */
+.navbar__links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    flex: 1;
+    justify-content: flex-end;
+}
+
+.navbar__link {
+    display: block;
+    padding: 25px 34px;
+    font-family: var(--font-primary);
+    font-size: clamp(12px, 1vw, 16px);
+    font-weight: 500;
+    color: var(--font-primary);
+    text-decoration: none;
+    transition: background 0.2s ease;
+    border-left: 2px solid #262626;
+}
+
+.navbar__link:hover {
+    background: #FFEFE5;
+}
+
+.navbar__link--active {
+    background: #FFDECC;
+}
+
+/* Contact */
+.navbar__links li:last-child .navbar__link {
+    border-radius: 0 6px 6px 0;
+    background-color: #FFAE80;
+}
+
+/* Burger */
+.navbar__burger {
+    display: none;
+    border: none;
+    cursor: pointer;
+    padding: 17px 30px;
+    border-left: 2px solid #262626;
+    background: #FFEFE5;
+    border-radius: 0 6px 6px 0;
+}
+
+/*  Mobile Menu  */
+.navbar__mobile-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    border: 2px solid #262626;
+    border-radius: 0 0 8px 8px;
+    list-style: none;
+    z-index: 100;
+    padding: 8px 0;
+    text-align: center;
+    background-color: var(--bg-main);
+}
+
+.navbar__mobile-menu .navbar__link {
+    padding: 14px 24px;
+    border-left: none;
+    border-bottom: 1px solid #FFDECC;
+}
+
+/*  1440  */
+@media (max-width: 1440px) {
+    .navbar__logo {
+        padding: 16px 20px;
+    }
+
+    .navbar__link {
+        padding: 23px 30px;
+    }
+
+}
+
+/* 992 */
+@media (max-width: 992px) {
+    .navbar__logo {
+        padding: 16px 20px;
+    }
+
+    .navbar__links {
+        display: none;
+    }
+
+    .navbar__burger {
+        display: block;
+    }
+
+    .navbar__mobile-menu {
+        display: flex;
+        flex-direction: column;
+    }
+}

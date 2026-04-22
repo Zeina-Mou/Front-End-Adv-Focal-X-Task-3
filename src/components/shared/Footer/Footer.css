@@ -1,0 +1,238 @@
+.footer {
+    padding: 100px 113px 40px;
+    background-color: #ffffff;
+    border: 2px solid #262626;
+    border-radius: 12px;
+    box-shadow: 6px 6px 0px 2px #1E1E1E;
+}
+
+/*  Grid  */
+.footer__grid {
+    display: grid;
+    grid-template-columns: 520px 1fr;
+    gap: 80px;
+    margin-bottom: 50px;
+}
+
+/*  Brand  */
+.footer__logo-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.footer__logo {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.footer__logo-title {
+    font-family: var(--font-secondary);
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--font-main);
+}
+
+.footer__brand-description {
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 150%;
+    color: #4C4C4D;
+    margin-bottom: 24px;
+}
+
+/*  Contact  */
+.footer__contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 16px;
+}
+
+.footer__contact-icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--bg-main);
+    border: 2px solid #262626;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.footer__contact-text {
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--font-main);
+}
+
+/*  Links  */
+.footer__links {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.footer__links-title {
+    font-weight: 600;
+    font-size: 20px;
+    margin-bottom: 16px;
+    color: var(--font-main);
+}
+
+.footer__links-list {
+    list-style: none;
+}
+
+.footer__links-item:not(:last-child) {
+    margin-bottom: 12px;
+}
+
+.footer__links-item a {
+    font-weight: 500;
+    font-size: 19px;
+    color: var(--font-main);
+    text-decoration: none;
+    transition: color 0.2s;
+}
+
+.footer__links-item a:hover {
+    color: #FF8D4D;
+}
+
+/*  Bottom  */
+.footer__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 24px 0;
+    border-top: 1px solid #262626;
+    border-bottom: 1px solid #262626;
+}
+
+.footer__legal {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.footer__legal a {
+    font-weight: 500;
+    font-size: 18px;
+    color: var(--font-main);
+    text-decoration: none;
+    padding: 0 12px;
+    border-right: 1px solid #262626;
+}
+
+.footer__legal a:last-child {
+    border-right: none;
+}
+
+.footer__legal a:first-child {
+    padding-left: 0;
+}
+
+.footer__social {
+    display: flex;
+    gap: 12px;
+}
+
+.footer__social-link {
+    width: 56px;
+    height: 56px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFDECC;
+    border: 2px solid #262626;
+    border-radius: 10px;
+    transition: background-color 0.2s;
+}
+
+.footer__copyright {
+    margin-top: 24px;
+    text-align: center;
+    color: #656567;
+    font-size: 14px;
+}
+
+/* 1440px  */
+@media (max-width: 1440px) {
+    .footer {
+        padding: 80px 60px 40px;
+    }
+
+    .footer__grid {
+        grid-template-columns: 393px 1fr;
+        gap: 60px;
+    }
+
+    .footer__brand-description,
+    .footer__contact-text,
+    .footer__links-title {
+        font-size: 18px;
+    }
+
+    .footer__links-item a {
+        font-size: 16px;
+    }
+
+    .footer__social-link {
+        width: 48px;
+        height: 48px;
+    }
+}
+
+/*  Breakpoint: 992px  */
+@media (max-width: 992px) {
+    .footer {
+        padding: 60px 30px 30px;
+    }
+
+    .footer__grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+
+    .footer__logo-wrapper {
+        justify-content: center;
+    }
+
+    .footer__links {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 32px 16px;
+    }
+
+    .footer__links-group:nth-child(1),
+    .footer__links-group:nth-child(2) {
+        grid-column: 1;
+    }
+
+    .footer__links-group:nth-child(3),
+    .footer__links-group:nth-child(4) {
+        grid-column: 2;
+    }
+
+    .footer__bottom {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .footer__legal {
+        justify-content: center;
+    }
+
+    .footer__legal a {
+        font-size: 14px;
+        padding: 0 6px;
+    }
+
+    .footer__social {
+        justify-content: center;
+    }
+}
