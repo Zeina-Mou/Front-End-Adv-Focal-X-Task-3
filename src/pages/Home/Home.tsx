@@ -1,11 +1,13 @@
 import Benefits from "../../components/sections/Benefits/Benefits"
+import FAQ from "../../components/sections/Faq/Faq"
 import HomeHero from "../../components/sections/HomeHero/HomeHero"
+import Navigate from "../../components/sections/Navigat/Navigate"
 import Testimonials from "../../components/sections/Testimonials/Testimonials"
 import Footer from "../../components/shared/Footer/Footer"
 import Navbar from "../../components/shared/NavBar/NavBar"
 import TopBanner from "../../components/shared/TopBanner/TopBanner"
 import { footerContactItems, footerLegalLinks, footerNavData, footerSocialLinks } from "../../data/footerData"
-import { heroStats, benefitsData, testimonialsData } from "../../data/homeData"
+import { heroStats, benefitsData, testimonialsData, navigateData, faqData } from "../../data/homeData"
 // Home Page
 function Home() {
     return (
@@ -32,6 +34,8 @@ function Home() {
                 subtitle="Our testimonials are heartfelt reflections of the nurturing environment we provide, where children flourish both academically and emotionally."
                 testimonials={testimonialsData}
             />
+            <FAQ {...faqData} />
+            <Navigate {...navigateData} />
             <Footer
             navData={footerNavData}
             contactItems={footerContactItems}

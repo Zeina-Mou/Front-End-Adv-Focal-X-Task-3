@@ -189,3 +189,30 @@ export interface FooterProps {
     socialLinks: SocialLink[]
     legalLinks: LegalLink[]
 }
+
+export interface NavItem {
+    id: number
+    title: string
+    description: string
+    path: string
+}
+
+export interface NavigateProps {
+    badge: string
+    title: string
+    subtitle: string
+    items: NavItem[]
+}
+
+export interface FaqItem {
+    id: number
+    question: string
+    answer: string
+}
+
+export interface FaqProps {
+    badge: string
+    title: string
+    subtitle: string
+    items: FaqItem[]
+}
